@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAYA-Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="raya.jpeg" type="image/jpeg">
+</head>
+<body >
+
+     <div class="container">
+        <video id="bgVideo" src="v.mp4" loop muted class="video"></video>
+        <h1 id="display">00:00:00:00</h1>
+        <div class="stopwatch">
+          <img src="7.png" alt="" onclick="reset()">
+          <img src="5.webp" alt="" onclick="start()">
+          <img src="6.png" alt="" onclick="stop()">
+        </div>
+     </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
